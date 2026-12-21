@@ -33,7 +33,7 @@
     "d3": "^7.9.0",
     "express": "^5.2.0",
     "mapbox-gl": "^3.15.0",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "qrcode": "^1.5.4"
   }
 }
